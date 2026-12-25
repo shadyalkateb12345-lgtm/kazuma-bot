@@ -1,6 +1,8 @@
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 import os
+import asyncio
+asyncio.set_event_loop(asyncio.new_event_loop())
 
 TOKEN = "9177505076:AAHOFDm6sezkG93sL_iXlyqerzGlqCqo3zA"
 URL = "https://vegeto-blue-bot-1.onrender.com"
